@@ -1,0 +1,47 @@
+DUELO ONLINE - COMO LIGAR (uma vez só, ~10 min)
+
+1) Crie o banco de dados grátis no Firebase
+   - Acesse console.firebase.google.com com sua conta Google.
+   - "Criar projeto" (ou "Add project"). Nome: mystic-realms. Pode desativar o Google Analytics.
+   - No menu à esquerda: Build > Realtime Database > "Criar banco de dados".
+     Escolha qualquer região e inicie em "modo bloqueado" (locked mode).
+   (Os nomes dos menus podem mudar um pouco com o tempo.)
+
+2) Cole as regras
+   - Na aba "Regras" (Rules) do Realtime Database, apague tudo e cole:
+
+{
+  "rules": {
+    "rooms": {
+      "$room": {
+        ".read": true,
+        ".write": true
+      }
+    }
+  }
+}
+
+   - Clique em "Publicar".
+
+3) Copie o endereço do banco
+   - Na aba "Dados" (Data), no topo aparece um endereço parecido com
+     https://mystic-realms-xxxxx-default-rtdb.firebaseio.com
+   - Copie esse endereço (sem a barra no final).
+
+4) Coloque o endereço no jogo
+   - No seu repositório do GitHub, abra o arquivo online.json, clique no lápis (editar)
+     e deixe assim (trocando pelo seu endereço):
+     {"db":"https://mystic-realms-xxxxx-default-rtdb.firebaseio.com"}
+   - Commit changes. Em 1-2 min o jogo já reconhece.
+
+COMO JOGAR
+- Arena PvP > "Duelo online com amigo".
+- Um toca em "Criar sala" e passa o código de 5 letras. O outro toca em "Entrar em uma sala" e digita o código.
+- Duelo 1 contra 1 em turnos, com as equipes de cada um. Quem vence ganha troféus.
+- Se alguém demorar 20 s para jogar, perde a vez. Se alguém sair/ficar sem conexão por ~40 s, o outro vence.
+- Ainda não funcionam no online: os golpes de cura, tempestade de gelo e vínculo de sangue, e itens que não sejam poções.
+
+AVISOS
+- Quem tiver o endereço do banco (ele fica visível no repositório público) consegue criar salas. Para um grupo de
+  amigos tudo bem; se virar problema, apague o banco e crie outro com endereço novo.
+- O jogo confia no aparelho de cada jogador (não há antitrapaça).

@@ -1,0 +1,35 @@
+MYSTIC REALMS - PACOTE PARA HOSPEDAR (GitHub Pages)
+
+O QUE TEM AQUI
+index.html (o jogo), a/ (músicas), icons/, manifest.webmanifest, sw.js, online.json
+(para ligar o duelo online, leia o LEIA-ME-ONLINE.txt)
+
+PRIMEIRA VEZ (uma vez só, ~10 min, pelo navegador do computador, sem programar)
+1. Crie conta grátis em github.com.
+2. "New repository". Nome: mystic-realms. Marque "Public". Create repository.
+3. Clique em "uploading an existing file". Arraste TUDO desta pasta para a página
+   (index.html, sw.js, manifest.webmanifest, online.json, a pasta "a" e a pasta "icons").
+   Espere terminar o envio e clique em "Commit changes".
+   ATENÇÃO: o GitHub só aceita arquivos de até 25 MB pelo navegador. O index.html
+   tem ~19 MB, então cabe, mas não deixe ele crescer além de 25 MB.
+4. Settings > Pages > Source: "Deploy from a branch" > Branch: main / (root) > Save.
+5. Em 1-2 minutos o link aparece: https://SEU-USUARIO.github.io/mystic-realms/
+
+AMIGOS (Android)
+- Abrir o link no Chrome > menu (3 pontinhos) > "Instalar app".
+- Vira um ícone e abre em tela cheia.
+
+VOCÊ (iPhone)
+- Abrir o link no SAFARI > botão Compartilhar > "Adicionar à Tela de Início".
+
+ATUALIZAR O JOGO
+- Eu envio um novo index.html (e, se houver música nova, arquivos novos na pasta a/).
+- No repositório: "Add file" > "Upload files" > arraste o novo index.html
+  (e a pasta a, se vier junto) > Commit changes.
+- Em 1-2 min todos recebem a versão nova ao abrir o jogo (se não vier, fechar o
+  app e abrir de novo). Não precisa reinstalar.
+
+IMPORTANTE
+- O progresso (save) fica no aparelho de cada um. NÃO troque o endereço do link
+  depois de distribuir: um endereço novo começa com save zerado.
+- Sem internet o jogo abre, mas as músicas grandes não tocam.
